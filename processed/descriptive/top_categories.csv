@@ -1,0 +1,62 @@
+object,column,value,count
+menu,event,DINNER,1827
+menu,event,BREAKFAST,830
+menu,event,LUNCHEON,532
+menu,event,LUNCH,520
+menu,event,DAILY MENU,218
+menu,event,TIFFIN,174
+menu,event,dinner,142
+menu,event,MENU,109
+menu,event,ANNUAL DINNER,104
+menu,event,SUPPER,104
+menu,event,BANQUET,74
+menu,event,[DINNER],74
+menu,event,Dinner,70
+menu,event,lunch,55
+menu,event,Breakfast,52
+menu,venue,COMMERCIAL,4704
+menu,venue,SOC;,541
+menu,venue,RESTAURANT,425
+menu,venue,PROF;,416
+menu,venue,COM,280
+menu,venue,RAILROAD,155
+menu,venue,GOVT;,148
+menu,venue,EDUC;,139
+menu,venue,"HOTEL,RESTAURANT",124
+menu,venue,HOTEL,122
+menu,venue,PATR;,95
+menu,venue,NAV;,85
+menu,venue,"FOREIGN,RESTAURANT",76
+menu,venue,MIL;,74
+menu,venue,POL;,70
+menu,occasion,DAILY;,828
+menu,occasion,COMPLIMENTARY/TESTIMONIAL,569
+menu,occasion,ANNIVERSARY;,557
+menu,occasion,DAILY,232
+menu,occasion,DAILY MENU;,225
+menu,occasion,RELIGIOUS HOLIDAY,87
+menu,occasion,PATRIOTIC HOLIDAY;,69
+menu,occasion,SECULAR HOLIDAY;,61
+menu,occasion,ANNUAL,52
+menu,occasion,?,49
+menu,occasion,OTHER (DAILY MENU);,39
+menu,occasion,ANNUAL;,32
+menu,occasion,OTHER (SOC);,32
+menu,occasion,SECULAR HOLIDAY,29
+menu,occasion,OTHER (DAILY);,24
+menu,currency,Dollars,5549
+menu,currency,Deutsche Marks,293
+menu,currency,Francs,162
+menu,currency,Canadian Dollars,98
+menu,currency,Swiss Francs,47
+menu,currency,Shillings,40
+menu,currency,Swedish kronor (SEK/kr),39
+menu,currency,Italian Lire,28
+menu,currency,Cents,24
+menu,currency,UK Pounds,22
+menu,currency,Belgian Francs,20
+menu,currency,Mexican pesos,19
+menu,currency,Dutch Guilders,17
+menu,currency,Austrian Schillings,15
+menu,currency,Danish kroner,14
+menu,status,complete,17545

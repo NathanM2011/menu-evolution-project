@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="571" viewBox="0 0 900 571" role="img">
+<title>menuitem · xpos</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#233b50">
+<text x="22" y="32" font-size="21" font-weight="bold">menuitem · xpos</text>
+<text x="22" y="55" font-size="13" fill="#526677">Counts by value range. Values above the 99th percentile are grouped.</text>
+<text x="268" y="93" text-anchor="end" font-size="13"><title>0 – 0.05223</title>0 – 0.05223</text>
+<rect x="280" y="78" width="77.48" height="19" rx="2" fill="#336b87"/>
+<text x="364.48" y="93" font-size="12">20,410</text>
+<text x="268" y="120" text-anchor="end" font-size="13"><title>0.05223 – 0.1045</title>0.05223 – 0.1045</text>
+<rect x="280" y="105" width="410.74" height="19" rx="2" fill="#336b87"/>
+<text x="697.74" y="120" font-size="12">108,192</text>
+<text x="268" y="147" text-anchor="end" font-size="13"><title>0.1045 – 0.1567</title>0.1045 – 0.1567</text>
+<rect x="280" y="132" width="530.00" height="19" rx="2" fill="#336b87"/>
+<text x="817.00" y="147" font-size="12">139,607</text>
+<text x="268" y="174" text-anchor="end" font-size="13"><title>0.1567 – 0.2089</title>0.1567 – 0.2089</text>
+<rect x="280" y="159" width="432.89" height="19" rx="2" fill="#336b87"/>
+<text x="719.89" y="174" font-size="12">114,028</text>
+<text x="268" y="201" text-anchor="end" font-size="13"><title>0.2089 – 0.2612</title>0.2089 – 0.2612</text>
+<rect x="280" y="186" width="335.19" height="19" rx="2" fill="#336b87"/>
+<text x="622.19" y="201" font-size="12">88,292</text>
+<text x="268" y="228" text-anchor="end" font-size="13"><title>0.2612 – 0.3134</title>0.2612 – 0.3134</text>
+<rect x="280" y="213" width="314.67" height="19" rx="2" fill="#336b87"/>
+<text x="601.67" y="228" font-size="12">82,888</text>
+<text x="268" y="255" text-anchor="end" font-size="13"><title>0.3134 – 0.3656</title>0.3134 – 0.3656</text>
+<rect x="280" y="240" width="338.86" height="19" rx="2" fill="#336b87"/>
+<text x="625.86" y="255" font-size="12">89,258</text>
+<text x="268" y="282" text-anchor="end" font-size="13"><title>0.3656 – 0.4179</title>0.3656 – 0.4179</text>
+<rect x="280" y="267" width="392.51" height="19" rx="2" fill="#336b87"/>
+<text x="679.51" y="282" font-size="12">103,391</text>
+<text x="268" y="309" text-anchor="end" font-size="13"><title>0.4179 – 0.4701</title>0.4179 – 0.4701</text>
+<rect x="280" y="294" width="283.46" height="19" rx="2" fill="#336b87"/>
+<text x="570.46" y="309" font-size="12">74,666</text>
+<text x="268" y="336" text-anchor="end" font-size="13"><title>0.4701 – 0.5223</title>0.4701 – 0.5223</text>
+<rect x="280" y="321" width="360.78" height="19" rx="2" fill="#336b87"/>
+<text x="647.78" y="336" font-size="12">95,033</text>
+<text x="268" y="363" text-anchor="end" font-size="13"><title>0.5223 – 0.5746</title>0.5223 – 0.5746</text>
+<rect x="280" y="348" width="381.28" height="19" rx="2" fill="#336b87"/>
+<text x="668.28" y="363" font-size="12">100,434</text>
+<text x="268" y="390" text-anchor="end" font-size="13"><title>0.5746 – 0.6268</title>0.5746 – 0.6268</text>
+<rect x="280" y="375" width="266.42" height="19" rx="2" fill="#336b87"/>
+<text x="553.42" y="390" font-size="12">70,178</text>
+<text x="268" y="417" text-anchor="end" font-size="13"><title>0.6268 – 0.679</title>0.6268 – 0.679</text>
+<rect x="280" y="402" width="333.27" height="19" rx="2" fill="#336b87"/>
+<text x="620.27" y="417" font-size="12">87,786</text>
+<text x="268" y="444" text-anchor="end" font-size="13"><title>0.679 – 0.7312</title>0.679 – 0.7312</text>
+<rect x="280" y="429" width="259.87" height="19" rx="2" fill="#336b87"/>
+<text x="546.87" y="444" font-size="12">68,453</text>
+<text x="268" y="471" text-anchor="end" font-size="13"><title>0.7312 – 0.7835</title>0.7312 – 0.7835</text>
+<rect x="280" y="456" width="192.45" height="19" rx="2" fill="#336b87"/>
+<text x="479.45" y="471" font-size="12">50,692</text>
+<text x="268" y="498" text-anchor="end" font-size="13"><title>0.7835 – 0.8357</title>0.7835 – 0.8357</text>
+<rect x="280" y="483" width="105.50" height="19" rx="2" fill="#336b87"/>
+<text x="392.50" y="498" font-size="12">27,791</text>
+<text x="268" y="525" text-anchor="end" font-size="13"><title>&gt; 0.835714</title>&gt; 0.835714</text>
+<rect x="280" y="510" width="50.53" height="19" rx="2" fill="#336b87"/>
+<text x="337.53" y="525" font-size="12">13,311</text>
+</g></svg>

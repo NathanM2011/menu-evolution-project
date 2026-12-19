@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="571" viewBox="0 0 900 571" role="img">
+<title>menupage · full_width</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#233b50">
+<text x="22" y="32" font-size="21" font-weight="bold">menupage · full_width</text>
+<text x="22" y="55" font-size="13" fill="#526677">Counts by value range. Values above the 99th percentile are grouped.</text>
+<text x="268" y="93" text-anchor="end" font-size="13"><title>558 – 907.9</title>558 – 907.9</text>
+<rect x="280" y="78" width="0.89" height="19" rx="2" fill="#336b87"/>
+<text x="287.89" y="93" font-size="12">24</text>
+<text x="268" y="120" text-anchor="end" font-size="13"><title>907.9 – 1258</title>907.9 – 1258</text>
+<rect x="280" y="105" width="19.14" height="19" rx="2" fill="#336b87"/>
+<text x="306.14" y="120" font-size="12">515</text>
+<text x="268" y="147" text-anchor="end" font-size="13"><title>1258 – 1608</title>1258 – 1608</text>
+<rect x="280" y="132" width="81.14" height="19" rx="2" fill="#336b87"/>
+<text x="368.14" y="147" font-size="12">2,183</text>
+<text x="268" y="174" text-anchor="end" font-size="13"><title>1608 – 1958</title>1608 – 1958</text>
+<rect x="280" y="159" width="321.94" height="19" rx="2" fill="#336b87"/>
+<text x="608.94" y="174" font-size="12">8,662</text>
+<text x="268" y="201" text-anchor="end" font-size="13"><title>1958 – 2307</title>1958 – 2307</text>
+<rect x="280" y="186" width="530.00" height="19" rx="2" fill="#336b87"/>
+<text x="817.00" y="201" font-size="12">14,260</text>
+<text x="268" y="228" text-anchor="end" font-size="13"><title>2307 – 2657</title>2307 – 2657</text>
+<rect x="280" y="213" width="435.71" height="19" rx="2" fill="#336b87"/>
+<text x="722.71" y="228" font-size="12">11,723</text>
+<text x="268" y="255" text-anchor="end" font-size="13"><title>2657 – 3007</title>2657 – 3007</text>
+<rect x="280" y="240" width="300.83" height="19" rx="2" fill="#336b87"/>
+<text x="587.83" y="255" font-size="12">8,094</text>
+<text x="268" y="282" text-anchor="end" font-size="13"><title>3007 – 3357</title>3007 – 3357</text>
+<rect x="280" y="267" width="193.34" height="19" rx="2" fill="#336b87"/>
+<text x="480.34" y="282" font-size="12">5,202</text>
+<text x="268" y="309" text-anchor="end" font-size="13"><title>3357 – 3707</title>3357 – 3707</text>
+<rect x="280" y="294" width="181.82" height="19" rx="2" fill="#336b87"/>
+<text x="468.82" y="309" font-size="12">4,892</text>
+<text x="268" y="336" text-anchor="end" font-size="13"><title>3707 – 4057</title>3707 – 4057</text>
+<rect x="280" y="321" width="170.11" height="19" rx="2" fill="#336b87"/>
+<text x="457.11" y="336" font-size="12">4,577</text>
+<text x="268" y="363" text-anchor="end" font-size="13"><title>4057 – 4407</title>4057 – 4407</text>
+<rect x="280" y="348" width="94.00" height="19" rx="2" fill="#336b87"/>
+<text x="381.00" y="363" font-size="12">2,529</text>
+<text x="268" y="390" text-anchor="end" font-size="13"><title>4407 – 4756</title>4407 – 4756</text>
+<rect x="280" y="375" width="51.36" height="19" rx="2" fill="#336b87"/>
+<text x="338.36" y="390" font-size="12">1,382</text>
+<text x="268" y="417" text-anchor="end" font-size="13"><title>4756 – 5106</title>4756 – 5106</text>
+<rect x="280" y="402" width="23.90" height="19" rx="2" fill="#336b87"/>
+<text x="310.90" y="417" font-size="12">643</text>
+<text x="268" y="444" text-anchor="end" font-size="13"><title>5106 – 5456</title>5106 – 5456</text>
+<rect x="280" y="429" width="24.20" height="19" rx="2" fill="#336b87"/>
+<text x="311.20" y="444" font-size="12">651</text>
+<text x="268" y="471" text-anchor="end" font-size="13"><title>5456 – 5806</title>5456 – 5806</text>
+<rect x="280" y="456" width="11.34" height="19" rx="2" fill="#336b87"/>
+<text x="298.34" y="471" font-size="12">305</text>
+<text x="268" y="498" text-anchor="end" font-size="13"><title>5806 – 6156</title>5806 – 6156</text>
+<rect x="280" y="483" width="11.11" height="19" rx="2" fill="#336b87"/>
+<text x="298.11" y="498" font-size="12">299</text>
+<text x="268" y="525" text-anchor="end" font-size="13"><title>&gt; 6156.93</title>&gt; 6156.93</text>
+<rect x="280" y="510" width="24.79" height="19" rx="2" fill="#336b87"/>
+<text x="311.79" y="525" font-size="12">667</text>
+</g></svg>
