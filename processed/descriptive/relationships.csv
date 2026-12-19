@@ -1,4 +1,0 @@
-child,foreign_key,parent,distinct_referenced_ids,unmatched_distinct_ids
-menupage,menu_id,menu,19816,2271
-menuitem,menu_page_id,menupage,26603,0
-menuitem,dish_id,dish,415050,3
